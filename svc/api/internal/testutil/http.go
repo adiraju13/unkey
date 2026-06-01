@@ -123,9 +123,8 @@ func NewHarness(t *testing.T, configs ...HarnessConfig) *Harness {
 	require.NoError(t, err)
 
 	caches, err := caches.New(caches.Config{
-		Broadcaster: nil,
-		NodeID:      "",
-		Clock:       clk,
+		NodeID: "",
+		Clock:  clk,
 	})
 	require.NoError(t, err)
 
@@ -198,6 +197,7 @@ func NewHarness(t *testing.T, configs ...HarnessConfig) *Harness {
 		Clock:   clk,
 		Counter: ctr,
 		DB:      db.ToMySQL(database),
+		Region:  "test-region",
 	})
 	require.NoError(t, err)
 
