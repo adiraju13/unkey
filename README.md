@@ -47,3 +47,5 @@ If you've found a security issue, please email [security@unkey.com](mailto:secur
 <a href="https://github.com/unkeyed/unkey/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=unkeyed/unkey" />
 </a>
+
+<!-- softlight indexing test -->
